@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登入｜台塑企業員工學習網</title>
+    <link rel="shortcut icon" href="../assets/images/favicons/favicon.ico" type="image/x-icon">
+    
+    <!-- 引用本地 CSS -->
+    <link href="../assets/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../assets/css/all.min.css" rel="stylesheet">
+    <link href="../assets/css/style.css" rel="stylesheet" >
+</head>
+<body>
+
+    <main class="login-layout">
+        
+        <!-- 左側：企業形象動態輪播區 (行動裝置會自動隱藏) -->
+        <div class="login-visual d-none d-lg-flex">
+            
+            <!-- Bootstrap 動態漸變輪播圖 -->
+            <div id="visualCarousel" class="carousel slide carousel-fade login-carousel" data-bs-ride="carousel" data-bs-pause="false" data-bs-interval="4000">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1920&q=80" alt="企業文化 1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=1920&q=80" alt="企業文化 2">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1614849963640-9cc74b2a826f?auto=format&fit=crop&w=1920&q=80" alt="企業文化 3">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 漸層遮罩 (壓在輪播圖之上，文字之下) -->
+            <div class="login-visual-overlay"></div>
+
+            <!-- 玻璃擬物化文字卡片 -->
+            <div class="visual-content">
+                <h2>探索學習的無限可能</h2>
+                <p>無論您是剛加入的新進夥伴，還是經驗豐富的資深同仁，這裡都有豐富的內部培訓資源，陪伴您在職涯中持續成長、突破自我。</p>
+            </div>
+        </div>
+
+        <!-- 右側：乾淨俐落的表單登入區 -->
+        <div class="login-form-container">
+            <div class="login-form-wrapper">
+                
+                <!-- 標題區：改為圖片 Logo -->
+                <!-- 可以將 src 替換為實際的圖片路徑，如 assets/images/logo.png -->
+                <img src="../../assets/images/favicon.png" alt="Logo" style="height: 140px; border-radius: 4px; margin: 0 0 20px;" onerror="this.style.display='none';">
+
+                <h1 class="login-title">登入台塑企業員工學習網</h1>
+                <p class="login-subtitle">請輸入您的企業帳號以繼續</p>
+
+                <!-- 登入表單 -->
+                <form id="loginForm">
+                    
+                    <!-- 帳號輸入 -->
+                    <div class="form-floating mb-3">
+                        <input type="text" class="form-control" id="employeeId" placeholder="Notes ID號碼" required autocomplete="username">
+                        <label for="employeeId"><i class="far fa-user me-2"></i>Notes ID號碼</label>
+                    </div>
+
+                    <!-- 密碼輸入 -->
+                    <div class="form-floating position-relative mb-3">
+                        <input type="password" class="form-control" id="password" placeholder="NT系統開機登入密碼" required autocomplete="current-password">
+                        <label for="password"><i class="fas fa-lock me-2"></i>NT系統開機密碼</label>
+                        <i class="fas fa-eye password-toggle" id="togglePassword" title="顯示/隱藏密碼" role="button" tabindex="0" aria-label="顯示或隱藏密碼"></i>
+                    </div>
+
+                    <!-- 網域選擇 (新增的區塊) -->
+                    <div class="form-floating mb-3">
+                        <select class="form-select" id="domainSelect" required style="border-radius:12px">
+                            <option value="" disabled selected>請選擇網域</option>
+                            <option value="TWFPG">TWFPG</option>
+                            <option value="NPCENG">NPCENG</option>
+                            <option value="NPCPFD">NPCPFD</option>
+                            <option value="FPCCMTN">FPCCMTN</option>
+                            <option value="FPCC">FPCC</option>
+                        </select>
+                        <label for="domainSelect"><i class="fas fa-globe me-2"></i>NT帳號網域</label>
+                    </div>
+
+                    <!-- 選項列 -->
+                    <div class="d-flex justify-content-between align-items-center mb-4 px-1">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="rememberMe">
+                            <label class="form-check-label text-muted" style="cursor: pointer; font-size: 0.95rem;" for="rememberMe">
+                                記住帳號
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- 登入按鈕 -->
+                    <button type="submit" class="btn btn-login mt-5" id="submitBtn">
+                        登入系統
+                    </button>
+                </form>
+
+                <!-- 版權說明 -->
+                <div class="text-center mt-5" style="color: #94a3b8; font-size: 0.85rem; letter-spacing: 0.5px;">
+                    &copy; 2026 台塑企業 版權所有
+                </div>
+            </div>
+        </div>
+    
+    </main>
+
+    <!-- 載入本地 Scripts -->
+    <script src="../assets/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/login.js"></script>
+</body>
+</html>

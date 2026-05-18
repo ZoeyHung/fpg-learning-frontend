@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>台塑企業員工學習網</title>
+    <link rel="shortcut icon" href="../assets/images/favicons/favicon.ico" type="image/x-icon">
+    
+    <!-- 引用本地 CSS -->
+    <link href="../assets/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../assets/css/all.min.css" rel="stylesheet">
+    <link href="../assets/css/style.css" rel="stylesheet" >
+</head>
+<body>
+    <!-- 共用元件佔位符 -->
+    <div id="bg-placeholder"></div>
+    <div id="sidebar-placeholder"></div>
+    <div id="header-placeholder"></div>
+
+    <!-- 主內容區域 -->
+    <main class="main-content" id="mainContent">
+
+        <!-- 移動端頂部導航 (僅保留選單按鈕) -->
+        <nav class="navbar navbar-light bg-white px-4 py-2 shadow-sm sticky-top d-lg-none">
+            <div class="container-fluid">
+                <button class="navbar-toggler border-0" type="button" id="sidebarToggle">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <span class="navbar-brand fw-bold text-primary">台塑企業員工學習網</span>
+            </div>
+        </nav>
+
+        <!-- 輪播圖 (Carousel) Hero 區塊 (全由 JS 動態載入資料) -->
+        <div id="heroCarousel" class="carousel slide hero-carousel-wrapper" data-bs-ride="carousel">
+            <div class="carousel-indicators mb-1" id="hero-indicators-placeholder">
+                <!-- 指示器佔位符 -->
+            </div>
+            
+            <div class="carousel-inner" id="hero-slides-placeholder">
+                <!-- 輪播項目佔位符 -->
+            </div>
+        </div>
+
+        <!-- 內容區塊 (統一 5:5 佈局) -->
+        <div class="content-wrapper">
+            
+            <!-- 第一排 (5:5) -->
+            <div class="row g-4 mb-4">
+                
+                <!-- 1. 最新消息 (左半 50%) -->
+                <div class="col-lg-6">
+                    <div class="section-header">
+                        <h5 class="section-title">最新消息</h5>
+                        <a href="../../modules/common/list.html?type=news" class="view-all">查看全部 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="card-grid-container" id="news-placeholder"></div>
+                </div>
+
+                <!-- 2. 近期活動 (右半 50%) -->
+                <div class="col-lg-6">
+                    <div class="section-header">
+                        <h5 class="section-title">近期活動</h5>
+                        <a href="../../modules/events/events.html" class="view-all">查看全部 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="card-grid-container" id="events-placeholder"></div>
+                </div>
+
+            </div>
+
+            <!-- 第二排 (5:5) -->
+            <div class="row g-4">
+                
+                <!-- 3. 書籍推薦 (左半 50%) -->
+                <div class="col-lg-6">
+                    <div class="section-header">
+                        <h5 class="section-title">書籍推薦</h5>
+                        <a href="../../modules/books/books.html" class="view-all">更多書籍 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="card-grid-container" id="books-placeholder"></div>
+                </div>
+
+                <!-- 4. 新人/常用工具 (右半 50%) -->
+                <div class="col-lg-6">
+                    <div class="section-header">
+                        <h5 class="section-title">新人專區</h5>
+                        <a href="../../modules/newcomer/newcomer.html" class="view-all">前往專區 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="d-flex gap-3" id="newcomer-tools-placeholder"></div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- 搜尋 Modal -->
+    <div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow">
+                <div class="modal-header border-bottom-0 pb-0">
+                    <h5 class="modal-title fw-bold" id="searchModalLabel">全站搜尋</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="關閉搜尋視窗"></button>
+                </div>
+                <div class="modal-body py-4">
+                    <div class="input-group input-group-lg">
+                        <span class="input-group-text bg-light border-end-0"><i class="fas fa-search text-muted"></i></span>
+                        <input type="text" class="form-control bg-light border-start-0" placeholder="輸入課程、文件、活動關鍵字..." autofocus aria-label="搜尋關鍵字">
+                        <button class="btn btn-primary px-4" type="button" aria-label="執行搜尋">搜尋</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 載入本地 Scripts -->
+    <script src="../assets/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/data.js"></script>
+    <script src="../assets/js/layout_loader.js"></script>
+    <script src="../assets/js/search.js"></script>
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>
